@@ -4,9 +4,9 @@
   "description": "Full-Stack Team Task Manager",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "concurrently \"nodemon server.js\" \"npm run dev --prefix client\"",
-    "build": "npm install --prefix client && npm run build --prefix client"
+    "start": "node init && node server.js",
+    "dev": "node init && concurrently \"nodemon server.js\" \"npm run dev --prefix client\"",
+    "build": "node init && npm install --prefix client && npm run build --prefix client"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

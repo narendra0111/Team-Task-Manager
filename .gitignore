@@ -1,7 +1,4 @@
 # Environment variables - NEVER commit this!
-.env
-.env.local
-.env.production
 
 # Dependencies
 node_modules/
@@ -16,3 +13,4 @@ npm-debug.log*
 
 # OS files
 .DS_Store
+config.bat
